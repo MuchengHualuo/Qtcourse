@@ -1,0 +1,4 @@
+build-qmake/
+build/
+bin/
+*.pro.user
